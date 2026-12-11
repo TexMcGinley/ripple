@@ -1,0 +1,25 @@
+item,value
+file,2024_SML.csv
+file bytes,122185203
+data rows (excl. header),4803
+data columns (excl. row-label column),5377
+country-industry nodes (Z rows = Z columns),4800
+countries/areas,96
+industries,50
+final demand columns,576
+Z cells > 0,13542527
+Z cells < 0,0
+Z cells == 0,9497473
+FD cells < 0 (inventory changes etc.),707
+nodes with zero output,88
+"world output, USD million",215250753.6
+"world value added, USD million",103904093.1
+"max |x - (Z row sum + FD row sum)|, USD million",1188.3018999999622
+"max |x - (Z col sum + TLS + VA)|, USD million",360.1203000030946
+pandas read_csv seconds (3 runs),4.04 / 3.86 / 3.66
+pyarrow read_csv seconds,3.8
+numpy cache load seconds,0.24
+cache bytes,207075208
+pandas version,2.2.3
+numpy version,2.1.3
+python version,3.13.5

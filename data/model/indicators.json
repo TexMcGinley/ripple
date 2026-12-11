@@ -1,0 +1,130 @@
+{
+ "850511": {
+  "hs6": "850511",
+  "year": 2024,
+  "hhi_extra_eu": 0.7815,
+  "world_export_hhi": 0.4072,
+  "tests": {
+   "hhi_gt_0_4": true,
+   "extra_eu_share_gt_50pct": true,
+   "imports_gt_exports_extra": true,
+   "imports_gt_exports_total": true,
+   "oecd_hhi_gt_2x_world": false
+  },
+  "eu_tests_passed": 4,
+  "china_world_share": 0.6244,
+  "china_exports_usd": 3113400000,
+  "china_shares": {
+   "EU27 (extra-EU imports)": {
+    "china_share": 0.8828,
+    "hhi": 0.7815,
+    "top_supplier": "China",
+    "import_value_usd": 1210400000
+   },
+   "Germany": {
+    "china_share": 0.8232,
+    "hhi": 0.6804,
+    "top_supplier": "China",
+    "import_value_usd": 619200000
+   },
+   "United States": {
+    "china_share": 0.743,
+    "hhi": 0.5573,
+    "top_supplier": "China",
+    "import_value_usd": 491800000
+   },
+   "Japan": {
+    "china_share": 0.2758,
+    "hhi": 0.2636,
+    "top_supplier": "Philippines",
+    "import_value_usd": 569100000
+   }
+  }
+ },
+ "chips_8541": [
+  {
+   "hs6": "854110",
+   "year": 2024,
+   "hhi": 0.2603,
+   "china_share": 0.4678,
+   "top_supplier": "CHN",
+   "top_share": 0.4678,
+   "extra_eu_imports_usd": 1244730900,
+   "tests": {
+    "hhi_gt_0_4": false,
+    "extra_eu_share_gt_50pct": true,
+    "imports_gt_exports_extra": true,
+    "imports_gt_exports_total": false,
+    "oecd_hhi_gt_2x_world": false
+   },
+   "eu_tests_passed": 2,
+   "flagged": false
+  },
+  {
+   "hs6": "854121",
+   "year": 2024,
+   "hhi": 0.3073,
+   "china_share": 0.5093,
+   "top_supplier": "CHN",
+   "top_share": 0.5093,
+   "extra_eu_imports_usd": 334260500,
+   "tests": {
+    "hhi_gt_0_4": false,
+    "extra_eu_share_gt_50pct": false,
+    "imports_gt_exports_extra": true,
+    "imports_gt_exports_total": false,
+    "oecd_hhi_gt_2x_world": false
+   },
+   "eu_tests_passed": 1,
+   "flagged": false
+  },
+  {
+   "hs6": "854129",
+   "year": 2024,
+   "hhi": 0.1628,
+   "china_share": 0.2827,
+   "top_supplier": "CHN",
+   "top_share": 0.2827,
+   "extra_eu_imports_usd": 2693168200,
+   "tests": {
+    "hhi_gt_0_4": false,
+    "extra_eu_share_gt_50pct": true,
+    "imports_gt_exports_extra": false,
+    "imports_gt_exports_total": false,
+    "oecd_hhi_gt_2x_world": false
+   },
+   "eu_tests_passed": 1,
+   "flagged": false
+  },
+  {
+   "hs6": "854130",
+   "year": 2024,
+   "hhi": 0.219,
+   "china_share": 0.3016,
+   "top_supplier": "CHE",
+   "top_share": 0.3227,
+   "extra_eu_imports_usd": 155923200,
+   "tests": {
+    "hhi_gt_0_4": false,
+    "extra_eu_share_gt_50pct": false,
+    "imports_gt_exports_extra": false,
+    "imports_gt_exports_total": false,
+    "oecd_hhi_gt_2x_world": false
+   },
+   "eu_tests_passed": 0,
+   "flagged": false
+  }
+ ],
+ "chips_854129_range": {
+  "hs6": "854129",
+  "years": [
+   2022,
+   2024
+  ],
+  "hhi_min": 0.1628,
+  "hhi_max": 0.1757,
+  "china_share_min": 0.2827,
+  "china_share_max": 0.3221
+ },
+ "source": "CEPII BACI HS22 V202601; EU screen as in docs/data-check-baci.md"
+}

@@ -1,0 +1,35 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Raw downloads stay local (large, re-downloadable)
+data/raw/*
+!data/raw/.gitkeep
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+scenarios/
+
+# Local screenshots (not committed)
+tmp-screens/
+
+# Preset stores are committed gzipped (.rl.gz); the server unzips them at start
+stores/presets/*.rl
+
+# Internal notes kept locally, not published
+_internal/

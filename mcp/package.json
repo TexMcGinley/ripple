@@ -1,0 +1,17 @@
+{
+  "name": "@ripple/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ripple's MCP server: lets your own AI agent use the running Ripple app over its HTTP API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --dir src"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@ripple/shared": "0.1.0"
+  }
+}

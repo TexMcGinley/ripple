@@ -1,0 +1,7 @@
+{
+  "extends": "../tsconfig.base.json",
+  // Typed-array indexing is hot and bounds are checked by construction, so
+  // noUncheckedIndexedAccess is off here only; strict stays on.
+  "compilerOptions": { "outDir": "dist", "rootDir": "src", "noUncheckedIndexedAccess": false },
+  "include": ["src"]
+}

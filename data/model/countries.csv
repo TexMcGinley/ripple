@@ -1,0 +1,97 @@
+iso3,name,output_usd,is_economy
+AGO,Angola,1.692192e+11,1
+ARE,United Arab Emirates,9.851921e+11,1
+ARG,Argentina,1.051097e+12,1
+AUS,Australia,3.378942e+12,1
+AUT,Austria,1.061433e+12,1
+BEL,Belgium,1.411526e+12,1
+BGD,Bangladesh,7.555386e+11,1
+BGR,Bulgaria,2.278481e+11,1
+BLR,Belarus,1.432132e+11,1
+BRA,Brazil,4.034395e+12,1
+BRN,Brunei,3.496266e+10,1
+CAN,Canada,3.888564e+12,1
+CHE,Switzerland,2.114892e+12,1
+CHL,Chile,5.860557e+11,1
+CHN,China,4.753664e+13,1
+CIV,Côte d'Ivoire,1.305153e+11,1
+CMR,Cameroon,6.880011e+10,1
+COD,DR Congo,1.144892e+11,1
+COL,Colombia,7.445894e+11,1
+CRI,Costa Rica,1.515451e+11,1
+CYP,Cyprus,7.026872e+10,1
+CZE,Czechia,7.640497e+11,1
+DEU,Germany,8.950957e+12,1
+DNK,Denmark,7.910512e+11,1
+EGY,Egypt,4.265732e+11,1
+ESP,Spain,3.208617e+12,1
+EST,Estonia,8.605347e+10,1
+FIN,Finland,5.74216e+11,1
+FRA,France,5.911896e+12,1
+GBR,United Kingdom,6.433638e+12,1
+GRC,Greece,4.515882e+11,1
+HKG,Hong Kong,7.649572e+11,1
+HRV,Croatia,1.584136e+11,1
+HUN,Hungary,4.418407e+11,1
+IDN,Indonesia,2.550367e+12,1
+IND,India,7.345239e+12,1
+IRL,Ireland,1.201446e+12,1
+ISL,Iceland,5.777654e+10,1
+ISR,Israel,9.105729e+11,1
+ITA,Italy,4.7127e+12,1
+JOR,Jordan,9.01211e+10,1
+JPN,Japan,7.295628e+12,1
+KAZ,Kazakhstan,4.503435e+11,1
+KEN,Kenya,1.85997e+11,1
+KHM,Cambodia,8.210678e+10,1
+KOR,Korea,4.532177e+12,1
+LAO,Lao PDR,2.845915e+10,1
+LTU,Lithuania,1.541807e+11,1
+LUX,Luxembourg,3.304854e+11,1
+LVA,Latvia,8.012558e+10,1
+MAR,Morocco,2.692674e+11,1
+MEX,Mexico,3.119768e+12,1
+MLT,Malta,5.978251e+10,1
+MMR,Myanmar,1.433116e+11,1
+MUS,Mauritius,2.228763e+10,1
+MYS,Malaysia,1.042623e+12,1
+NGA,Nigeria,6.076176e+11,1
+NLD,Netherlands,2.393297e+12,1
+NOR,Norway,7.952206e+11,1
+NZL,New Zealand,4.936318e+11,1
+PAK,Pakistan,6.048847e+11,1
+PER,Peru,4.408346e+11,1
+PHL,Philippines,8.386849e+11,1
+POL,Poland,1.893605e+12,1
+PRT,Portugal,5.83333e+11,1
+ROU,Romania,7.155161e+11,1
+RUS,Russia,3.985407e+12,1
+SAU,Saudi Arabia,1.97618e+12,1
+SEN,Senegal,6.023629e+10,1
+SGP,Singapore,1.35784e+12,1
+STP,São Tomé and Príncipe,1.39752e+09,1
+SVK,Slovakia,3.175935e+11,1
+SVN,Slovenia,1.404477e+11,1
+SWE,Sweden,1.169632e+12,1
+THA,Thailand,1.164418e+12,1
+TUN,Tunisia,9.082651e+10,1
+TUR,Türkiye,2.462221e+12,1
+TWN,Taiwan,1.635814e+12,1
+UKR,Ukraine,3.83963e+11,1
+USA,United States,4.802225e+13,1
+VNM,Viet Nam,1.787729e+12,1
+ZAF,South Africa,7.737357e+11,1
+ZMB,Zambia,4.348463e+10,1
+A2_X,Northern America unspecified,1.818655e+10,0
+A7_X,South America unspecified,5.005724e+11,0
+A9_X,Latin America and the Caribbean unspecified,1.750954e+12,0
+E_O,Other Europe,4.107175e+11,0
+F4_X,Northern Africa unspecified,4.996117e+11,0
+F6_X,Sub-Saharan Africa unspecified,1.491717e+12,0
+O_O,Other Oceania,9.131498e+10,0
+S2_X,Eastern Asia unspecified,1.620859e+11,0
+S3_X,Western Asia unspecified,1.724513e+12,0
+S4_X,Central Asia unspecified,4.099782e+11,0
+S7_X,Southern Asia unspecified,1.008583e+12,0
+S8_X,South-eastern Asia unspecified,4.789667e+09,0
+ROW,Rest of the world,1.495871e+11,0

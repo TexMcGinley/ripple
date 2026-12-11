@@ -1,0 +1,168 @@
+{
+ "850511": {
+  "year": 2024,
+  "world_exports_usd": 4985967946,
+  "rows": [
+   {
+    "iso3": "CHN",
+    "name": "China",
+    "value_usd": 3113383769,
+    "world_share": 0.6244291585343457,
+    "shocked": true
+   },
+   {
+    "iso3": "JPN",
+    "name": "Japan",
+    "value_usd": 429221248,
+    "world_share": 0.08608584183625637,
+    "shocked": false
+   },
+   {
+    "iso3": "VNM",
+    "name": "Viet Nam",
+    "value_usd": 292820714,
+    "world_share": 0.05872896038870764,
+    "shocked": false
+   },
+   {
+    "iso3": "PHL",
+    "name": "Philippines",
+    "value_usd": 284304132,
+    "world_share": 0.05702085033019184,
+    "shocked": false
+   },
+   {
+    "iso3": "DEU",
+    "name": "Germany",
+    "value_usd": 230867174,
+    "world_share": 0.04630338110882031,
+    "shocked": false
+   },
+   {
+    "iso3": "USA",
+    "name": "United States",
+    "value_usd": 94146586,
+    "world_share": 0.01888230871510701,
+    "shocked": false
+   },
+   {
+    "iso3": "MYS",
+    "name": "Malaysia",
+    "value_usd": 60297110,
+    "world_share": 0.012093360938746796,
+    "shocked": false
+   },
+   {
+    "iso3": "THA",
+    "name": "Thailand",
+    "value_usd": 54575541,
+    "world_share": 0.010945826686227155,
+    "shocked": false
+   },
+   {
+    "iso3": "CHE",
+    "name": "Switzerland",
+    "value_usd": 52582589,
+    "world_share": 0.010546114529714226,
+    "shocked": false
+   },
+   {
+    "iso3": "NLD",
+    "name": "Netherlands",
+    "value_usd": 39180709,
+    "world_share": 0.007858195123663557,
+    "shocked": false
+   },
+   {
+    "iso3": "KOR",
+    "name": "Korea",
+    "value_usd": 35349738,
+    "world_share": 0.007089844616502073,
+    "shocked": false
+   }
+  ]
+ },
+ "8541_8542": {
+  "year": 2024,
+  "world_exports_usd": 1048824671780,
+  "rows": [
+   {
+    "iso3": "TWN",
+    "name": "Taiwan",
+    "value_usd": 226399432451,
+    "world_share": 0.21586013233915347,
+    "shocked": true
+   },
+   {
+    "iso3": "CHN",
+    "name": "China",
+    "value_usd": 219732475853,
+    "world_share": 0.20950353454222592,
+    "shocked": false
+   },
+   {
+    "iso3": "KOR",
+    "name": "Korea",
+    "value_usd": 141969888434,
+    "world_share": 0.1353609352009784,
+    "shocked": false
+   },
+   {
+    "iso3": "MYS",
+    "name": "Malaysia",
+    "value_usd": 86714756140,
+    "world_share": 0.08267802853343745,
+    "shocked": false
+   },
+   {
+    "iso3": "SGP",
+    "name": "Singapore",
+    "value_usd": 78436567299,
+    "world_share": 0.07478520424761018,
+    "shocked": false
+   },
+   {
+    "iso3": "USA",
+    "name": "United States",
+    "value_usd": 53735816808,
+    "world_share": 0.05123431804555371,
+    "shocked": false
+   },
+   {
+    "iso3": "JPN",
+    "name": "Japan",
+    "value_usd": 46923881524,
+    "world_share": 0.0447394905807886,
+    "shocked": false
+   },
+   {
+    "iso3": "VNM",
+    "name": "Viet Nam",
+    "value_usd": 39997365759,
+    "world_share": 0.03813541656215901,
+    "shocked": false
+   },
+   {
+    "iso3": "PHL",
+    "name": "Philippines",
+    "value_usd": 25754820166,
+    "world_share": 0.024555887040958447,
+    "shocked": false
+   },
+   {
+    "iso3": "DEU",
+    "name": "Germany",
+    "value_usd": 23808291238,
+    "world_share": 0.022699972529816686,
+    "shocked": false
+   },
+   {
+    "iso3": "THA",
+    "name": "Thailand",
+    "value_usd": 18294776215,
+    "world_share": 0.017443121531410245,
+    "shocked": false
+   }
+  ]
+ }
+}

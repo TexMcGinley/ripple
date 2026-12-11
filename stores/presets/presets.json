@@ -1,0 +1,1638 @@
+[
+  {
+    "id": "taiwan-chips-40",
+    "name": "Taiwan chips",
+    "file": "taiwan-chips-40.rl",
+    "path": "stores/presets/taiwan-chips-40.rl",
+    "parentId": null,
+    "created": "2026-12-07",
+    "shock": {
+      "kind": "industry",
+      "source": "TWN_C26",
+      "cut": 0.4,
+      "destinations": "all",
+      "durationDays": 180
+    },
+    "assumptions": {
+      "critical": [
+        {
+          "supplier": "C26",
+          "buyer": "C27",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "C26",
+          "buyer": "C28",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "C26",
+          "buyer": "C29",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "C26",
+          "buyer": "C301",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "C26",
+          "buyer": "C302T309",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C27",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C28",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C29",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C301",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C302T309",
+          "on": true,
+          "setBy": "default"
+        }
+      ],
+      "substitution": [],
+      "endUse": [
+        {
+          "product": "850511",
+          "shares": null
+        }
+      ],
+      "stock": [
+        {
+          "supplier": "C26",
+          "buyer": "*",
+          "days": 40,
+          "source": "US Department of Commerce, \"Results from Semiconductor Supply Chain Request for Information\", 25 Jan 2022",
+          "year": 2019,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Department of Commerce survey: median buyer inventory of hard-to-get chips was 40 days in 2019.",
+          "options": [
+            {
+              "name": "normal",
+              "label": "Normal",
+              "days": 40,
+              "year": 2019,
+              "basis": "measured",
+              "source": "US Department of Commerce, \"Results from Semiconductor Supply Chain Request for Information\", 25 Jan 2022",
+              "method": "US Department of Commerce survey: median buyer inventory of hard-to-get chips was 40 days in 2019."
+            },
+            {
+              "name": "thin",
+              "label": "Thin",
+              "days": 5,
+              "year": 2021,
+              "basis": "measured",
+              "source": "US Department of Commerce, \"Results from Semiconductor Supply Chain Request for Information\", 25 Jan 2022",
+              "method": "Same survey: under 5 days in 2021, during the chip shortage."
+            }
+          ],
+          "active": "normal"
+        },
+        {
+          "supplier": "D",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "E",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H49",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H50",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H51",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H52",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H53",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "@goods",
+          "buyer": "@services",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "supplierIn": [
+            "A01",
+            "A02",
+            "A03",
+            "B05",
+            "B06",
+            "B07",
+            "B08",
+            "C10T12",
+            "C13T15",
+            "C16",
+            "C17_18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24A",
+            "C24B",
+            "C25",
+            "C26",
+            "C27",
+            "C28",
+            "C29",
+            "C301",
+            "C302T309",
+            "C31T33",
+            "F"
+          ],
+          "buyerIn": [
+            "B09",
+            "D",
+            "E",
+            "G",
+            "H49",
+            "H50",
+            "H51",
+            "H52",
+            "H53",
+            "I",
+            "J58T60",
+            "J61",
+            "J62_63",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T"
+          ],
+          "basis": "benchmark",
+          "method": "Service and utility buyers hold little stock of services, but they do buy goods (computers, supplies, parts). For inputs from goods suppliers they get the median US industry benchmark: about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this buyer."
+        },
+        {
+          "supplier": "*",
+          "buyer": "A01",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "A02",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "A03",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B05",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B06",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B07",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B08",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B09",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C10T12",
+          "days": 21,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 37.3B of materials in stock (average of end 2023 and end 2024) for USD 661.1B a year of materials used = 20.6 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C13T15",
+          "days": 46,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 3.9B of materials in stock (average of end 2023 and end 2024) for USD 30.7B a year of materials used = 46.2 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C16",
+          "days": 43,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 8.0B of materials in stock (average of end 2023 and end 2024) for USD 67.6B a year of materials used = 43.1 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C17_18",
+          "days": 37,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 15.0B of materials in stock (average of end 2023 and end 2024) for USD 150.0B a year of materials used = 36.5 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C19",
+          "days": 9,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 13.6B of materials in stock (average of end 2023 and end 2024) for USD 580.8B a year of materials used = 8.5 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C20",
+          "days": 35,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 31.9B of materials in stock (average of end 2023 and end 2024) for USD 330.0B a year of materials used = 35.2 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C21",
+          "days": 88,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 17.6B of materials in stock (average of end 2023 and end 2024) for USD 73.1B a year of materials used = 88.0 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C22",
+          "days": 45,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 17.0B of materials in stock (average of end 2023 and end 2024) for USD 137.6B a year of materials used = 45.0 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C23",
+          "days": 40,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 8.3B of materials in stock (average of end 2023 and end 2024) for USD 75.9B a year of materials used = 39.7 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C24A",
+          "days": 44,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 11.6B of materials in stock (average of end 2023 and end 2024) for USD 96.7B a year of materials used = 43.9 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C24B",
+          "days": 30,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 6.1B of materials in stock (average of end 2023 and end 2024) for USD 73.5B a year of materials used = 30.4 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C25",
+          "days": 51,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 30.1B of materials in stock (average of end 2023 and end 2024) for USD 213.7B a year of materials used = 51.4 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C26",
+          "days": 68,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 32.6B of materials in stock (average of end 2023 and end 2024) for USD 175.7B a year of materials used = 67.7 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C27",
+          "days": 70,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 17.4B of materials in stock (average of end 2023 and end 2024; end 2023 estimated as the midpoint of end 2022 and end 2024) for USD 90.7B a year of materials used = 70.0 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C28",
+          "days": 73,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 47.4B of materials in stock (average of end 2023 and end 2024) for USD 237.9B a year of materials used = 72.7 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C29",
+          "days": 24,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 36.0B of materials in stock (average of end 2023 and end 2024) for USD 542.4B a year of materials used = 24.2 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C301",
+          "days": 48,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 2.8B of materials in stock (average of end 2023 and end 2024) for USD 21.5B a year of materials used = 47.5 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C302T309",
+          "days": 41,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 17.2B of materials in stock (average of end 2023 and end 2024) for USD 152.8B a year of materials used = 41.1 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C31T33",
+          "days": 63,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 16.9B of materials in stock (average of end 2023 and end 2024) for USD 98.0B a year of materials used = 62.9 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "D",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "E",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "F",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "G",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H49",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H50",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H51",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H52",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H53",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "I",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "J58T60",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "J61",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "J62_63",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "K",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "L",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "M",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "N",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "O",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "P",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "Q",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "R",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "S",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "T",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        }
+      ]
+    },
+    "fix": null,
+    "preset": true,
+    "sentence": "Taiwan cuts chip exports by 40% to all countries",
+    "defaultFix": {
+      "kind": "move",
+      "from": "SGP_C26",
+      "to": "USA_C29",
+      "amountUsd": 164762176
+    }
+  },
+  {
+    "id": "taiwan-chips-40-thin",
+    "name": "Thin stocks (2021)",
+    "file": "taiwan-chips-40-thin.rl",
+    "path": "stores/presets/taiwan-chips-40-thin.rl",
+    "parentId": null,
+    "created": "2026-12-07",
+    "shock": {
+      "kind": "industry",
+      "source": "TWN_C26",
+      "cut": 0.4,
+      "destinations": "all",
+      "durationDays": 180
+    },
+    "assumptions": {
+      "critical": [
+        {
+          "supplier": "C26",
+          "buyer": "C27",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "C26",
+          "buyer": "C28",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "C26",
+          "buyer": "C29",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "C26",
+          "buyer": "C301",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "C26",
+          "buyer": "C302T309",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C27",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C28",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C29",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C301",
+          "on": true,
+          "setBy": "default"
+        },
+        {
+          "supplier": "HS:850511",
+          "buyer": "C302T309",
+          "on": true,
+          "setBy": "default"
+        }
+      ],
+      "substitution": [],
+      "endUse": [
+        {
+          "product": "850511",
+          "shares": null
+        }
+      ],
+      "stock": [
+        {
+          "supplier": "C26",
+          "buyer": "*",
+          "days": 5,
+          "source": "US Department of Commerce, \"Results from Semiconductor Supply Chain Request for Information\", 25 Jan 2022",
+          "year": 2021,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "Same survey: under 5 days in 2021, during the chip shortage.",
+          "options": [
+            {
+              "name": "normal",
+              "label": "Normal",
+              "days": 40,
+              "year": 2019,
+              "basis": "measured",
+              "source": "US Department of Commerce, \"Results from Semiconductor Supply Chain Request for Information\", 25 Jan 2022",
+              "method": "US Department of Commerce survey: median buyer inventory of hard-to-get chips was 40 days in 2019."
+            },
+            {
+              "name": "thin",
+              "label": "Thin",
+              "days": 5,
+              "year": 2021,
+              "basis": "measured",
+              "source": "US Department of Commerce, \"Results from Semiconductor Supply Chain Request for Information\", 25 Jan 2022",
+              "method": "Same survey: under 5 days in 2021, during the chip shortage."
+            }
+          ],
+          "active": "thin"
+        },
+        {
+          "supplier": "D",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "E",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H49",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H50",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H51",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H52",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "H53",
+          "buyer": "*",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: electricity, water and transport cannot be stocked, so 3 days (Hallegatte 2012: non-stockable supplies last at most three days)."
+        },
+        {
+          "supplier": "@goods",
+          "buyer": "@services",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "supplierIn": [
+            "A01",
+            "A02",
+            "A03",
+            "B05",
+            "B06",
+            "B07",
+            "B08",
+            "C10T12",
+            "C13T15",
+            "C16",
+            "C17_18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24A",
+            "C24B",
+            "C25",
+            "C26",
+            "C27",
+            "C28",
+            "C29",
+            "C301",
+            "C302T309",
+            "C31T33",
+            "F"
+          ],
+          "buyerIn": [
+            "B09",
+            "D",
+            "E",
+            "G",
+            "H49",
+            "H50",
+            "H51",
+            "H52",
+            "H53",
+            "I",
+            "J58T60",
+            "J61",
+            "J62_63",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T"
+          ],
+          "basis": "benchmark",
+          "method": "Service and utility buyers hold little stock of services, but they do buy goods (computers, supplies, parts). For inputs from goods suppliers they get the median US industry benchmark: about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this buyer."
+        },
+        {
+          "supplier": "*",
+          "buyer": "A01",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "A02",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "A03",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B05",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B06",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B07",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B08",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "B09",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C10T12",
+          "days": 21,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 37.3B of materials in stock (average of end 2023 and end 2024) for USD 661.1B a year of materials used = 20.6 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C13T15",
+          "days": 46,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 3.9B of materials in stock (average of end 2023 and end 2024) for USD 30.7B a year of materials used = 46.2 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C16",
+          "days": 43,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 8.0B of materials in stock (average of end 2023 and end 2024) for USD 67.6B a year of materials used = 43.1 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C17_18",
+          "days": 37,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 15.0B of materials in stock (average of end 2023 and end 2024) for USD 150.0B a year of materials used = 36.5 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C19",
+          "days": 9,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 13.6B of materials in stock (average of end 2023 and end 2024) for USD 580.8B a year of materials used = 8.5 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C20",
+          "days": 35,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 31.9B of materials in stock (average of end 2023 and end 2024) for USD 330.0B a year of materials used = 35.2 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C21",
+          "days": 88,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 17.6B of materials in stock (average of end 2023 and end 2024) for USD 73.1B a year of materials used = 88.0 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C22",
+          "days": 45,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 17.0B of materials in stock (average of end 2023 and end 2024) for USD 137.6B a year of materials used = 45.0 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C23",
+          "days": 40,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 8.3B of materials in stock (average of end 2023 and end 2024) for USD 75.9B a year of materials used = 39.7 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C24A",
+          "days": 44,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 11.6B of materials in stock (average of end 2023 and end 2024) for USD 96.7B a year of materials used = 43.9 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C24B",
+          "days": 30,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 6.1B of materials in stock (average of end 2023 and end 2024) for USD 73.5B a year of materials used = 30.4 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C25",
+          "days": 51,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 30.1B of materials in stock (average of end 2023 and end 2024) for USD 213.7B a year of materials used = 51.4 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C26",
+          "days": 68,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 32.6B of materials in stock (average of end 2023 and end 2024) for USD 175.7B a year of materials used = 67.7 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C27",
+          "days": 70,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 17.4B of materials in stock (average of end 2023 and end 2024; end 2023 estimated as the midpoint of end 2022 and end 2024) for USD 90.7B a year of materials used = 70.0 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C28",
+          "days": 73,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 47.4B of materials in stock (average of end 2023 and end 2024) for USD 237.9B a year of materials used = 72.7 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C29",
+          "days": 24,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 36.0B of materials in stock (average of end 2023 and end 2024) for USD 542.4B a year of materials used = 24.2 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C301",
+          "days": 48,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 2.8B of materials in stock (average of end 2023 and end 2024) for USD 21.5B a year of materials used = 47.5 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C302T309",
+          "days": 41,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 17.2B of materials in stock (average of end 2023 and end 2024) for USD 152.8B a year of materials used = 41.1 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "C31T33",
+          "days": 63,
+          "source": "US Census Bureau, Annual Integrated Economic Survey (AIES), via FRED",
+          "year": 2024,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "measured",
+          "method": "US Census 2024: USD 16.9B of materials in stock (average of end 2023 and end 2024) for USD 98.0B a year of materials used = 62.9 days."
+        },
+        {
+          "supplier": "*",
+          "buyer": "D",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "E",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "F",
+          "days": 39,
+          "source": "Guasch and Kogan, \"Just-in-Case Inventories: A Cross-Country Analysis\", World Bank Policy Research Working Paper 3012 (2003)",
+          "year": 2003,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "benchmark",
+          "method": "The median US industry holds about 0.106 of a year of raw materials = 39 days. An old, general figure, not specific to this sector."
+        },
+        {
+          "supplier": "*",
+          "buyer": "G",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H49",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H50",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H51",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H52",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "H53",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "I",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "J58T60",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "J61",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "J62_63",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "K",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "L",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "M",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "N",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "O",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "P",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "Q",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "R",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "S",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        },
+        {
+          "supplier": "*",
+          "buyer": "T",
+          "days": 3,
+          "source": "Hallegatte, S. (2012), \"Modeling the Roles of Heterogeneity, Substitution, and Inventories in the Assessment of Natural Disaster Economic Costs\", World Bank Policy Research Working Paper 6047, sections 3.1.1 and 3.2",
+          "year": null,
+          "placeholder": false,
+          "setBy": "default",
+          "basis": "assumption",
+          "method": "Modelling choice: services hold little physical input stock, so 3 days for inputs from services, utilities and transport. Hallegatte (2012) allows at most three days for supplies that cannot be stocked."
+        }
+      ]
+    },
+    "fix": null,
+    "preset": true,
+    "sentence": "Taiwan cuts chip exports by 40% to all countries"
+  }
+]

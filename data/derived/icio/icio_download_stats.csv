@@ -1,0 +1,13 @@
+item,value
+server zip size (Content-Length),144160549
+server zip Content-MD5 (base64),LcBHomvSuI+sFXhWYv6CVw==
+server zip Last-Modified,"Tue, 27 Oct 2026 17:53:32 GMT"
+zip url,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2026/2020-2024_SML.zip
+readme url,https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2026/ReadMe_ICIO_small.xlsx
+route used,already extracted (browser download)
+zip present locally,False
+extracted 2020_SML.csv bytes,118279533
+extracted 2021_SML.csv bytes,119827388
+extracted 2022_SML.csv bytes,121167979
+extracted 2023_SML.csv bytes,122134311
+extracted 2024_SML.csv bytes,122185203

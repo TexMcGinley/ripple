@@ -1,0 +1,36 @@
+{
+  "name": "ripple",
+  "private": true,
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Ripple: local stress tests for supply chain shocks, built on Relate",
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "engine",
+    "server",
+    "mcp",
+    "app"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "npm run build -w shared && npm run build -w engine && npm run build -w server && npm run build -w mcp && npm run build -w app",
+    "start": "npm run build && npm run serve -w server",
+    "dev": "npm run build -w shared && npm run build -w engine && npm run dev -w server",
+    "dev:app": "npm run dev -w app",
+    "mcp": "node mcp/dist/index.js",
+    "agent:demo": "node mcp/dist/demo.js",
+    "test": "npm run build -w shared && npm run build -w engine && npm run test -w shared && npm run test -w engine && npm run test -w server && npm run test -w mcp && npm run test -w app",
+    "typecheck": "npm run build -w shared && npm run build -w engine && npm run typecheck --workspaces --if-present",
+    "build:store": "npm run build -w shared && npm run build -w engine && npm run build -w server && npm run build:store -w server",
+    "build:presets": "npm run build -w shared && npm run build -w engine && npm run build -w server && npm run build:presets -w server",
+    "check:engine": "npm run build -w shared && npm run build -w engine && npm run build -w server && npm run check:engine -w server --"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2",
+    "@types/node": "^22.10.0"
+  }
+}

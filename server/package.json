@@ -1,0 +1,26 @@
+{
+  "name": "@ripple/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node --input-type=module -e \"import {cpSync,mkdirSync} from 'node:fs'; mkdirSync('dist/src/store',{recursive:true}); cpSync('src/store/child','dist/src/store/child',{recursive:true})\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "serve": "node dist/src/index.js",
+    "dev": "npm run build && node dist/src/index.js",
+    "test": "vitest run --dir test",
+    "build:store": "node dist/scripts/build-base-store.js",
+    "build:presets": "node dist/scripts/build-presets.js",
+    "check:engine": "node dist/scripts/check-engine.js"
+  },
+  "dependencies": {
+    "@relate/relate": "1.5.0",
+    "@ripple/engine": "0.1.0",
+    "@ripple/shared": "0.1.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
+}

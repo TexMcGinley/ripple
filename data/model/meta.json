@@ -1,0 +1,51 @@
+{
+ "run_date": "2026-12-06",
+ "units": "current USD",
+ "link_threshold": 0.001,
+ "display_threshold": 0.02,
+ "export_min_usd": 10000.0,
+ "data": [
+  {
+   "name": "OECD Inter-Country Input-Output Tables",
+   "edition": "2026",
+   "year": 2024,
+   "file": "2024_SML.csv",
+   "licence": "OECD Terms and Conditions",
+   "credit": "OECD. (2026) OECD Inter-Country Input-Output Tables, https://oe.cd/icio"
+  },
+  {
+   "name": "CEPII BACI",
+   "edition": "HS22 V202601",
+   "year": 2024,
+   "licence": "Etalab Open Licence 2.0",
+   "credit": "Gaulier, G. and Zignago, S. (2010) BACI: International Trade Database at the Product-Level, CEPII"
+  },
+  {
+   "name": "UNSD HS 2022 to ISIC Rev.4 correlation tables",
+   "licence": "terms to confirm",
+   "credit": "United Nations Statistics Division"
+  }
+ ],
+ "rows": {
+  "links": {
+   "count": 338516,
+   "display_count": 38243,
+   "cross_border": 203024,
+   "flow_value_kept_share": 0.9366550600868093
+  },
+  "sector_inputs_rows": 225631,
+  "exports_rows": 336903,
+  "exports_dropped_share": 7.188666196382274e-06,
+  "industries": 4800,
+  "countries": 96,
+  "economies": 83,
+  "world_output_usd": 215250753585100.0,
+  "icio_seconds": 4.7,
+  "product_850511": {
+   "exporter_total_usd": 3113383769,
+   "destinations": 187,
+   "destinations_not_in_model": 106
+  }
+ },
+ "build_seconds": 8.7
+}

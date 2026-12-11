@@ -1,0 +1,6 @@
+model,direct_shock_usd_m,loss_other_nodes_usd_m,loss_other_nodes_outside_taiwan_usd_m,loss_incl_shock_usd_m,multiplier_other_over_direct,value_added_loss_incl_shock_usd_m,world_output_loss_pct,world_va_loss_pct,nodes_loss_ge_1pct,nodes_loss_ge_0.1pct,nodes_loss_ge_10pct,rounds_or_iterations,seconds,DEU_C29_loss_pct,USA_C26_loss_pct,CHN_C26_loss_pct,JPN_C29_loss_pct,MEX_C29_loss_pct
+a_ghosh,132920.7,151571.7,138775.0,284492.5,1.14,108613.0,0.1322,0.1045,31,288,0,48,0.4,0.0395,0.0525,1.7163,0.1095,0.166
+b_nosub,132920.7,85872302.0,85352696.9,86005222.7,646.041,41466558.5,39.9558,39.9085,4627,4627,4627,83,2.0,40.0,40.0,40.0,40.0,40.0
+b_nosub_rounds_1,132920.7,4305125.1,3826100.8,4438045.8,32.389,1986005.8,2.0618,1.9114,1580,4304,160,1,,0.8929,1.7805,2.1688,1.7476,1.9595
+b_nosub_rounds_2,132920.7,13024352.1,12514976.0,13157272.9,97.986,6096628.9,6.1125,5.8676,4627,4627,1016,2,,2.6766,4.5904,17.6837,9.9262,4.772
+b_nosub_rounds_3,132920.7,27846406.5,27335847.0,27979327.2,209.496,12947735.2,12.9985,12.4612,4627,4627,2451,3,,9.2788,10.9126,23.3864,14.862,15.1009

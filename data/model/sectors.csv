@@ -1,0 +1,51 @@
+code,name,short_name,export_noun
+A01,Agriculture and hunting,agriculture,agriculture
+A02,Forestry and logging,forestry,forestry
+A03,Fishing and aquaculture,fishing,fishing
+B05,Mining of coal and lignite,coal mining,coal mining
+B06,Extraction of crude petroleum and natural gas,oil and gas extraction,oil and gas extraction
+B07,Mining of metal ores,metal ore mining,metal ore mining
+B08,Other mining and quarrying,other mining,other mining
+B09,Mining support service activities,mining services,mining services
+C10T12,Manufacture of food products; beverages and tobacco products,food and drink,food and drink
+C13T15,"Manufacture of textiles, wearing apparel, leather and related products",textiles and clothing,textiles and clothing
+C16,Manufacture of wood and of products of wood and cork,wood products,wood products
+C17_18,Manufacture of paper and paper products; Printing and reproduction of recorded media,paper and printing,paper and printing
+C19,Manufacture of coke and refined petroleum products,refined petroleum,refined petroleum
+C20,Manufacture of chemicals and chemical products,chemicals,chemicals
+C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,pharmaceuticals,pharmaceuticals
+C22,Manufacture of rubber and plastic products,rubber and plastics,rubber and plastics
+C23,Manufacture of other non-metallic mineral products,non-metallic minerals,non-metallic minerals
+C24A,Manufacture of basic iron and steel,iron and steel,iron and steel
+C24B,Manufacture of basic precious and other non-ferrous metals,non-ferrous metals,non-ferrous metals
+C25,Manufacture of fabricated metal products,metal products,metal products
+C26,"Manufacture of computer, electronic and optical products",electronics,chip
+C27,Manufacture of electrical equipment,electrical equipment,electrical equipment
+C28,Manufacture of machinery and equipment n.e.c.,machinery,machinery
+C29,"Manufacture of motor vehicles, trailers and semi-trailers",motor vehicles,motor vehicles
+C301,Building of ships and boats,shipbuilding,shipbuilding
+C302T309,Manufacture of other transport equipment,other transport equipment,other transport equipment
+C31T33,Manufacture of furniture; other manufacturing; repair and installation of machinery and equipment,furniture and other manufacturing,furniture and other manufacturing
+D,"Electricity, gas, steam and air conditioning supply",electricity and gas,electricity and gas
+E,"Water supply; sewerage, waste management and remediation activities",water and waste,water and waste
+F,Construction,construction,construction
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,wholesale and retail,wholesale and retail
+H49,Land transport and transport via pipelines,land transport,land transport
+H50,Water transport,water transport,water transport
+H51,Air transport,air transport,air transport
+H52,Warehousing and support activities for transportation,warehousing,warehousing
+H53,Postal and courier activities,postal services,postal services
+I,Accommodation and food service activities,hotels and restaurants,hotels and restaurants
+J58T60,"Publishing, Motion picture, video, television programme production and broadcasting activities",publishing and media,publishing and media
+J61,Telecommunications,telecoms,telecoms
+J62_63,Computer programming and information service activities,IT services,IT services
+K,Financial and insurance activities,finance,finance
+L,Real estate activities,real estate,real estate
+M,"Professional, scientific and technical activities",professional services,professional services
+N,Administrative and support service activities,administrative services,administrative services
+O,Public administration and defence; compulsory social security,public administration,public administration
+P,Education,education,education
+Q,Human health and social work activities,health,health
+R,"Arts, entertainment and recreation activities",arts and recreation,arts and recreation
+S,Other service activities,other services,other services
+T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,households,households

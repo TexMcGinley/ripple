@@ -1,0 +1,15 @@
+item,usd_million,share
+TWN_C26 output (x),332301.9,
+sold as intermediate inputs (Z row sum),209365.7,0.63
+sold to final demand (FD row sum),122936.1,0.37
+  of which to Taiwan's own intermediate users,70385.4,0.2118
+  of which to Taiwan's own final demand,50347.4,0.1515
+"exported (sales to any other area, Z + FD)",211569.0,0.6367
+  exported as intermediate inputs,138980.3,0.4182
+  exported to final demand,72588.7,0.2184
+share of exports that are intermediate inputs,138980.3,0.6569
+world C26 output,4997143.8,0.0665
+TWN_C26 rank among 96 areas' C26 output,3.0,
+"Taiwan total output, all industries",1635813.7,0.2031
+"Taiwan total exports, all industries",471723.1,0.4485
+"BACI 2024 Taiwan (code 490) exports HS 8541+8542, USD million",226399.4,1.0701
