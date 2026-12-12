@@ -2,7 +2,9 @@
 
 Ripple is a free, local stress-test tool for supply chain shocks at country and industry level. It is built on Relate, Neo4j's embedded graph database, for the Relate by Neo4j Hackathon.
 
-If Taiwan's chip exports drop 40% for six months, what breaks, where, when, and why? Screening that only sees direct imports misses most of the effect, and full economic models take weeks. Ripple shows in minutes which industries in which countries are hit, through which supply paths, and from which day, as a range from "lost inputs cost the same in output" to "missing critical parts stop production". Then it tests a fix, such as moving the remaining supply, and compares it with doing nothing. The ripple itself is computed inside each scenario's Relate file, round by round, with Cypher.
+**Demo video (2 minutes):** https://youtu.be/YEUk3Vbf21U
+
+If Taiwan's chip exports drop 40% for six months, what breaks, where, when, and why? Screening that only sees direct buyers misses the supplier's supplier: in the Taiwan preset, up to USD 47B of losses land two or more steps away from Taiwan. Ripple shows in minutes which industries in which countries are hit, through which supply paths, and from which day, as a range from "lost inputs cost the same in output" to "missing critical parts stop production". Then it tests a fix, such as holding more stock, and compares it with doing nothing. The ripple itself is computed inside each scenario's Relate file, round by round, with Cypher.
 
 Three things to look for:
 
@@ -18,14 +20,14 @@ No API keys, no account, no data download. After `npm install` it works offline.
 
 **The question they ask:** if a country cuts the supply of an industry or a product, which countries and industries are exposed, through which routes, from which day, and what helps: more stock, other suppliers, or moving the remaining supply?
 
-**Why direct trade data is not enough:** trade data shows who buys from the shocked supplier, not the buyers' buyers. In the Taiwan preset, industries that buy nothing at all from Taiwan electronics carry 10% to 16% of the knock-on loss, and China construction, which buys no chips, has the sixth-largest high-end loss of the 1,116 industries hit.
+**Why direct trade data is not enough:** trade data shows who buys from the shocked supplier, not the buyers' buyers. In the Taiwan preset, up to USD 47B of losses land two or more steps away from Taiwan, more than Taiwan's own lost chip exports (USD 41.7B). Industries that buy nothing at all from Taiwan electronics carry 10% to 16% of the knock-on loss, and China construction, which buys no chips from Taiwan, has the sixth-largest high-end loss of the 1,116 industries hit.
 
-## Judge walkthrough
+## Quick start
 
 You need Node 20 or newer. Python is not needed.
 
 ```sh
-git clone https://github.com/Neo4j-Hackaton/ripple.git
+git clone https://github.com/TexMcGinley/ripple.git
 cd ripple
 npm install
 npm start
@@ -35,21 +37,23 @@ npm start
 
 The first visit opens a short intro. "Guided tour: Taiwan" walks through the Taiwan preset in 8 steps, hands on: you click the highlighted control each time ("Show me" does it for you after a few seconds). "Build my own shock" opens a 3-step wizard. "Replay intro" in the left rail opens the intro again.
 
-1. **Taiwan preset.** The first screen shows "Taiwan cuts chip exports by 40% to all countries". The ring graph shows the shocked industry in the center and the most affected industries by order of effect. The list on the right is ranked by low-end loss, with a range bar for each industry.
-2. **Click China construction** in the list (or in the graph). It buys no chips from Taiwan, yet ranks 6th of 1,116 industries at the high end. The detail panel shows the range, the split by order, the supply paths with their shares and the link input shares.
-3. **View Cypher.** Open the Cypher tab in the bottom drawer. It shows the exact query that was run against the scenario file for this hit, with timing.
-4. **Edit and run a read query.** Change the query in the drawer and run it. Only read queries are allowed. Try one from "Example queries" below.
-5. **Run your own scenario.** Open "Scenario settings" in the top bar. It has the shock (what, how much, where to, how long), the key questions for it (days of stock, substitution, which industries stop) and an Advanced section with every value. Try "Thin" chip stocks (5 days, 2021) and press Run. A progress view shows each round as the Cypher engine computes it in the new file (USD 1M cut-off, see below).
-6. **Test a fix.** Choose "Test a fix" and one of three kinds: "More stock" (buyers hold more days of the lost input), "Other suppliers" (buyers replace part of it from elsewhere) or "Who gets supply first" (move some of the remaining supply from one buyer to another, capped at what was lost). A fix runs with its baseline's cut-off, so the two compare like for like (exact on the presets, 2 to 4 minutes). Compare shows the world change at both ends, a graph that colors each industry blue (better) or vermilion (worse) at the chosen end, the list, and a drawer table with one column group per fix that you can export as CSV. Up to three fixes per baseline; the Fixes menu lists them, and on the Taiwan preset it also offers "Thin stocks (2021)" as a comparison.
-7. **Rare earth magnets preset.** In the left rail, pick "Rare earth magnets". It is a product shock (HS 850511, China). The Indicators tab shows the EU screen, and the "Does it match reality?" box compares the result with reported plant stoppages in 2025.
-8. **Map tab.** Switch from Graph to Map for the country view, colored by loss in five bins (share of output or USD, low or high end). Hover a country for its loss and largest hits; click it to focus on it in the map, the graph and the results at once (Esc clears). Select an industry to draw its main route from the shock as numbered hops.
-9. **Ripple graph controls.** Rings count supplier links from the shock along each industry's main supplier; Replay grows the picture ring by ring from the file's `Round` nodes. Hover an industry to light its chain back to the shock; zoom with the wheel or the + and minus buttons. "Focus on a country" adds that country's 15 largest hits with their routes and fades the rest. The full screen button gives the graph the whole window.
-10. **Find an industry.** Type in the "Find an industry" field above the results (for example "china construction"). Choosing one opens its details and highlights it and its chain in the graph.
-11. **Hidden exposure.** Sort the results by "Hidden exposure" to see industries that are hit mostly through others (step 2 or later), which trade screening misses.
-12. **Delete and export.** In the left rail, each scenario file has an export button (it downloads the `.rl` file and shows its path on disk). Files you made also have a delete button, which asks in a centered dialog first; presets cannot be deleted.
-13. **For agents.** Every setting has a stable id, and the server can list and change them: see `docs/settings-api.md` for the schema, the preview route and a Taiwan example.
+## A 5-minute path
 
-The Taiwan preset is the 180-day shock (a six-month disruption), chips Normal (40 days).
+1. **Taiwan preset.** The first screen shows "Taiwan cuts chip exports by 40% to all countries" (a six-month shock, chips Normal at 40 days of stock). The ring graph shows the shocked industry in the center and the most affected industries step by step. Press "Replay the ripple" to watch it grow ring by ring from the file's `Round` nodes.
+2. **China construction.** Type "china construction" in "Find an industry", or sort the results by high end. It buys no chips from Taiwan, yet ranks 6th of 1,116 industries at the high end. The detail panel shows the range, the day its shortage starts, the split by step and the supply paths with their shares.
+3. **View Cypher.** In the detail panel, press "View Cypher". The Cypher tab in the bottom drawer shows the exact query run against the scenario file for this hit, with timing. Edit it and run your own read query; try one from "Example queries" below.
+4. **Test a fix.** Choose "Test a fix" and "More stock" (buyers hold more days of the lost input), then Run. A fix runs exact on the presets and takes 2 to 4 minutes.
+5. **Compare.** Compare shows the world change at both ends, a graph that colors each industry blue (better) or vermilion (worse), the list, and a drawer table you can export as CSV.
+
+## More to explore
+
+- **Other fixes.** "Other suppliers" (buyers replace part of the lost input from elsewhere) and "Who gets supply first" (move some of the remaining supply from one buyer to another, capped at what was lost). Up to three fixes per baseline; the Fixes menu lists them, and on the Taiwan preset it also offers "Thin stocks (2021)" as a comparison.
+- **Your own scenario.** "Scenario settings" in the top bar has the shock (what, how much, where to, how long), the key questions for it (days of stock, substitution, which industries stop) and an Advanced section with every value. Press Run, and a progress view shows each round as the Cypher engine computes it in the new file (USD 1M cut-off, see below).
+- **Map.** Switch from Graph to Map for the country view, colored by loss (share of output or USD, low or high end). Click a country to focus on it in the map, the graph and the results at once (Esc clears). Select an industry to draw its main route from the shock as numbered hops.
+- **Hidden exposure.** Sort the results by "Hidden exposure" to see industries hit mostly through others (step 2 or later), which trade screening misses.
+- **Graph controls.** Hover an industry to light its chain back to the shock; zoom with the wheel or the + and minus buttons. "Focus on a country" adds that country's 15 largest hits with their routes. The full screen button gives the graph the whole window.
+- **Export and delete.** In the left rail, each scenario file has an export button (it downloads the `.rl` file and shows its path on disk). Files you made can be deleted; presets cannot.
+- **Settings API.** Every setting has a stable id, and the server can list and change them: see `docs/settings-api.md`.
 
 ## Ask your own agent
 
@@ -63,17 +67,17 @@ The drawer's Agent tab shows this command and the Claude Desktop entry with your
 
 ## How Ripple uses Relate
 
-**Mode: embedded.** The server uses `@relate/relate` 1.5.0, Relate's embedded Node package. Every scenario is one Relate file (`.rl`), and each open file lives in its own child process (Node cannot close a store, so process exit is the close). There is no database server to install or run.
+**Mode: single file.** Every scenario is one Relate file (`.rl`), opened with `@relate/relate` 1.5.0, Relate's embedded Node package. Each open file lives in its own child process (Node cannot close a store, so process exit is the close). There is no database server to install or run.
 
-**Why this mode.** One portable file per scenario: a judge can inspect it, share it and open it with the Relate CLI or Neo4j Browser, and it holds both the input graph and the results. No server, no account, and it works offline.
+**Why this mode.** Each scenario is one portable `.rl` file, and the ripple is computed as Cypher inside that file. A finished scenario can be inspected, shared and reopened, in the app, with the Relate CLI or in Neo4j Browser, with no server and no setup, and it works offline. The file holds both the input graph and the results.
 
 **What the graph models.**
 
 - `(:Industry)` nodes, one per country and sector (4,800), linked by `(:Industry)-[:SUPPLIES {value_usd, input_share}]->(:Industry)` for who buys what from whom (338,516 links, OECD 2024).
-- `(:Country)`, `(:Sector)` and `(:Product)` nodes with trade flows between countries, for product shocks such as rare earth magnets.
-- In a scenario file: a `(:Scenario)` node, `SHOCK_LINK`s from the shocked industry to its direct buyers, one `(:Round)` node per round of the ripple with `REACHED` links to the industries it hit, and each industry's loss written on its node.
+- `(:Country)`, `(:Sector)` and `(:Product)` nodes with trade flows between countries, for shocks to a single product.
+- In a scenario file: a `(:Scenario)` node, `SHOCK_LINK`s from the shocked industry to its direct buyers, one `(:Round)` node per round of the ripple with `REACHED` links to the industries it hit, the lost dollars on every `SUPPLIES` link, and each industry's loss written on its node.
 
-**The ripple runs as Cypher inside the file, round by round.** Running a scenario copies `stores/base.rl` to a new file and computes the ripple there: each round is three Cypher queries that update both ends of the range and pass the loss on along `SUPPLIES`, until a round adds less than a millionth of the total. The app's results, countries, graph, routes and replay are then read back from the file with Cypher; nothing is computed in memory and written in afterwards.
+**The ripple runs as Cypher inside the file, round by round.** Running a scenario copies `stores/base.rl` to a new file and computes the ripple there: each round is three Cypher queries that update both ends of the range and pass the loss on along `SUPPLIES`, until a round adds less than a millionth of the total. The app's results, countries, graph, routes and replay are then read back from the file with Cypher; nothing is computed in memory and written in afterwards. A TypeScript reference engine is used only in tests, to check the Cypher engine's numbers.
 
 | File | What it is |
 | --- | --- |
@@ -135,7 +139,7 @@ ORDER BY round
 
 On the Taiwan preset: round 1 adds USD 18.6B at the low end (78.8B at the high end), round 2 USD 7.87B (31.8B), round 3 USD 2.79B (11.2B); 13 rounds in all.
 
-**Speed and the cut-off.** For scenarios made in the app, losses of USD 1M or less are counted but not passed on, and the app shows how much was not traced further; presets are built exact. Measured on a Windows laptop (engine time): the Taiwan preset, exact, 119 s over 13 rounds (Thin stocks: 175 s, 17 rounds); the same shock at the USD 1M cut-off, 26 s over 9 rounds, with the low end 1% below the exact run; the agent demo's Germany pharmaceuticals scenario, 8 s. A fix runs at its baseline's cut-off: 2 to 4 minutes on a preset (substitution is the slowest), seconds at USD 1M. Opening a preset and its first hit takes under 100 ms, because both preset stores open in the background at start.
+**Speed and the cut-off.** Presets are built exact. For scenarios made in the app, losses of USD 1M or less are counted but not passed on, and the app shows how much was not traced further. Engine time on a Windows laptop: the Taiwan preset, exact, 119 s over 13 rounds (Thin stocks: 175 s, 17 rounds); the same shock at the USD 1M cut-off, 26 s over 9 rounds, with the low end 1% below the exact run. A fix runs at its baseline's cut-off: 2 to 4 minutes on a preset, seconds at USD 1M. Opening a preset and its first hit takes under 100 ms, because both preset stores open in the background at start.
 
 ## Rebuild the data
 
@@ -147,7 +151,7 @@ python -I pipeline/build_stock_cover.py  # downloads US Census series from FRED,
 npm run build:store                   # data/model/ to stores/base.rl (about 1 minute)
 npm run build:presets                 # preset scenario files in stores/presets/, .rl and .rl.gz (Cypher engine, exact)
 RIPPLE_PRESET_IDS=taiwan-chips-40-thin npm run build:presets   # only the listed presets; the others stay byte for byte
-npm run check:engine                  # compare the Cypher and TypeScript engines on both presets
+npm run check:engine                  # compare the Cypher engine with the TypeScript reference engine
 node server/dist/scripts/top10.js     # Taiwan headline rows and top 10 lists, Normal and Thin (exact, after a build)
 ```
 
@@ -158,8 +162,8 @@ The raw OECD ICIO and CEPII BACI files are not in the repository; see `docs/data
 | Path | Contents |
 | --- | --- |
 | `shared/` | Types, API paths, number formats and sentence builders shared by all packages |
-| `engine/` | The calculation: pure TypeScript, no file or database access |
-| `server/` | Node server: loads the base store, writes scenario files, serves the API and the app |
+| `engine/` | TypeScript reference engine, used in tests to check the Cypher engine (no file or database access) |
+| `server/` | Node server: loads the base store, runs the Cypher engine in scenario files, serves the API and the app |
 | `mcp/` | MCP server for your own agent (`npm run mcp`) and the scripted demo client (`npm run agent:demo`); see `docs/agent.md` |
 | `app/` | React and Vite front end |
 | `pipeline/` | Python scripts that build `data/model/` from the raw data |
@@ -172,7 +176,7 @@ Tests: `npm test` (`RIPPLE_SLOW_TESTS=1 npm test` adds the engine equality tests
 
 ## Method in short
 
-Ripple uses the OECD inter-country input-output table for 2024. A shock cuts some exports for a number of days. Each buyer of the cut supply loses inputs once its stock runs out. At the low end a buyer's output falls by the value of what it lost. At the high end, a lost critical input cuts output by the share of that input lost. A buyer that loses output sells less to its own buyers, after their own stock runs out, so the loss moves step by step along the links until it is tiny or every window has closed. Every number is output lost during the shock. Paths carry the loss, and each path's dollars are exact at the low end. Product shocks (rare earth magnets) start from trade flows and spread to the industries that use the product, with end-use weights that you can edit. The full method is in the app under Learn: "How it's calculated".
+Ripple uses the OECD inter-country input-output table for 2024. A shock cuts some exports for a number of days. Each buyer of the cut supply loses inputs once its stock runs out. At the low end a buyer's output falls by the value of what it lost. At the high end, a lost critical input cuts output by the share of that input lost. A buyer that loses output sells less to its own buyers, after their own stock runs out, so the loss moves step by step along the links until it is tiny or every window has closed. Every number is output lost during the shock. Paths carry the loss, and each path's dollars are exact at the low end. A shock to a single product starts from trade flows and spreads to the industries that use the product, with end-use weights that you can edit. The full method is in the app under Learn: "How it's calculated".
 
 ## Limitations in short
 
@@ -180,10 +184,10 @@ Ripple uses the OECD inter-country input-output table for 2024. A shock cuts som
 - Days of stock are US values for every country (other countries likely hold more, so ripples outside the US may be too fast), and suppliers' own finished-goods stock is not counted (ripples may start a little early). Where paths with different stock meet, their windows are averaged.
 - Substitution is unknown, so Ripple shows a range.
 - Links under 0.1% of a buyer's inputs are dropped, which understates the effect slightly (the kept links carry about 83% of the full-table effect in the Taiwan check).
-- Industry averages: a product's effect depends on the end-use assumption.
 - Cheap critical inputs are diluted: industry data counts inputs by value. A chip worth a few dollars can stop a whole car, but in industry data chips are a tiny share of what the car industry buys, so results can understate such cases.
+- For a shock to a single product, its effect depends on the end-use assumption that maps the product to the industries that use it.
 - Data year 2024: later events are not in the numbers.
-- Taiwan is code 490 ("Other Asia, nes") in BACI trade data. Magnets are mapped to ICIO sector C25 by the official bridge, an assumption. C26 holds all electronics, not only chips.
+- Taiwan is code 490 ("Other Asia, nes") in BACI trade data. ICIO sector C26 holds all electronics, not only chips.
 
 Each limitation, with which way it biases the result, is under Learn: "Limitations".
 
@@ -193,7 +197,7 @@ Each limitation, with which way it biases the result, is under Learn: "Limitatio
 | --- | --- | --- |
 | OECD Inter-Country Input-Output Tables, 2026 edition, year 2024. OECD. (2026) OECD Inter-Country Input-Output Tables, https://oe.cd/icio | Industry flows | OECD Terms and Conditions (https://www.oecd.org/en/about/terms-conditions.html); acknowledgement passed on |
 | CEPII BACI HS22 V202601, year 2024. Gaulier, G. and Zignago, S. (2010) BACI: International Trade Database at the Product-Level, CEPII | Product trade flows | Etalab Open Licence 2.0 |
-| UNSD HS 2022 to ISIC Rev.4 correlation tables | Product to sector bridge | Terms to confirm |
+| UNSD HS 2022 to ISIC Rev.4 correlation tables | Product to sector bridge | Published by the UN Statistics Division; see its terms of use |
 | Natural Earth, via the `world-atlas` package | Map | Public domain |
 | US Census Bureau, Annual Integrated Economic Survey, 2023 and 2024, via FRED (series AIES<NAICS>INMUS and AIES<NAICS>TCMUS) | Days of stock, factory sectors | Public domain; citation requested |
 
